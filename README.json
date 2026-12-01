@@ -42,7 +42,7 @@
                 "open_issues": 34,
                 "owner": "ucbepic",
                 "repo": "DataAgentBench",
-                "stars": 212,
+                "stars": 211,
                 "topics": [
                   "agents",
                   "data-agents",
@@ -67,7 +67,7 @@
                 "open_issues": 9,
                 "owner": "ByteDance-Seed",
                 "repo": "DAComp",
-                "stars": 436,
+                "stars": 437,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:34:28.572Z"
@@ -109,7 +109,7 @@
                 "open_issues": 10,
                 "owner": "ServiceNow",
                 "repo": "insight-bench",
-                "stars": 79,
+                "stars": 80,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:34:28.572Z"
@@ -357,7 +357,7 @@
                 "open_issues": 140,
                 "owner": "xlang-ai",
                 "repo": "Spider2",
-                "stars": 894,
+                "stars": 895,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:34:28.572Z"
@@ -951,11 +951,11 @@
             "id": 627480054,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T10:52:10Z",
-            "open_issues": 546,
+            "last_commit": "2026-11-30T09:45:25Z",
+            "open_issues": 551,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT",
-            "stars": 20343,
+            "stars": 20351,
             "topics": [
               "agents",
               "bgi",
@@ -1207,7 +1207,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-06-09T13:59:38Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "UBC-NLP",
             "repo": "MoCA-Agent",
             "stars": 3,
@@ -1290,7 +1290,7 @@
             "open_issues": 1,
             "owner": "InternScience",
             "repo": "MLEvolve",
-            "stars": 473,
+            "stars": 475,
             "topics": []
           },
           "first_seen": "2026-08-29T00:34:28.572Z"
@@ -1355,8 +1355,8 @@
             "id": 1277684919,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-15T08:06:18Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-01T01:34:29Z",
+            "open_issues": 3,
             "owner": "OpenDataBox",
             "repo": "awesome-agent-memory",
             "stars": 65,
@@ -1407,11 +1407,11 @@
             "id": 1032419366,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-11-21T03:09:15Z",
-            "open_issues": 187,
+            "last_commit": "2026-11-30T12:46:17Z",
+            "open_issues": 188,
             "owner": "gepa-ai",
             "repo": "gepa",
-            "stars": 7638,
+            "stars": 7655,
             "topics": [
               "agent-skills",
               "coding-agent",
@@ -1543,7 +1543,7 @@
                 "open_issues": 0,
                 "owner": "HKUSTDial",
                 "repo": "NL2SQL_Handbook",
-                "stars": 1638,
+                "stars": 1639,
                 "topics": [
                   "ai4db",
                   "awesome",
@@ -1626,7 +1626,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:41:36.888Z",
+    "last_updated": "2026-12-01T06:55:17.217Z",
     "original_repository_info": {
       "archived": false,
       "description": "📚 A curated & auto-maintained reading list on LLM-based Data Agents — data preparation, NL2SQL, table reasoning, data analysis, data science & AutoML agents, database operations, agent memory, and benchmarks.",
@@ -1635,7 +1635,7 @@
       "language": "Python",
       "license": null,
       "last_commit": "2026-07-31T07:49:09Z",
-      "open_issues": 11,
+      "open_issues": 12,
       "owner": "SJTU-DMTai",
       "repo": "Awesome-Data-Agent-Papers",
       "stars": 66,
